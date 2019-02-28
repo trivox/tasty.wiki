@@ -1,4 +1,4 @@
-Стиль форматирования кода в применяется используемый в проекте [LLVM](https://llvm.org/docs/CodingStandards.html).
+Стиль форматирования кода применяется используемый в проекте [LLVM](https://llvm.org/docs/CodingStandards.html).
 
 Ниже следующие ссылки служат источником информации для формирования собственных рекомендаций:
 - [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
