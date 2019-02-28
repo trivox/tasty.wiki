@@ -1,4 +1,4 @@
-Предлагаю проголосовать за стиль форматирования C++ кода который в дальнейшем будет применяться.
+Предлагаю выработать свой гайдлайн по стилю форматирования C++ кода на основе следующих материалов:
 
 **LLVM:**
 [LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
@@ -15,3 +15,15 @@
 
 **WebKit:**
 [Code Style Guidelines](https://webkit.org/code-style-guidelines/)
+
+## Набросок гайдлайна
+
+1. Comment out the reason to deviate code style rules
+
+1. Write comments as English prose, which means they should use proper capitalization, punctuation, etc. Aim to describe what the code is trying to do and why, not how it does it at a micro level.
+
+1. Comment every meaningful statement of headers
+
+1. Good things to talk about here are what happens when something unexpected happens: does the method return null? Abort? Format your hard disk?
+
+1. Use C++ style one line comments (//)
