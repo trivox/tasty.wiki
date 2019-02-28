@@ -1,20 +1,11 @@
-Предлагаю выработать свой гайдлайн по стилю форматирования C++ кода на основе следующих материалов:
+Стиль форматирования кода в применяется используемый в проекте [LLVM](https://llvm.org/docs/CodingStandards.html).
 
-**LLVM:**
-[LLVM Coding Standards](https://llvm.org/docs/CodingStandards.html)
-
-**Google:**
-[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
-
-**Chromium:**
-[Chromium C++ style guide](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++.md), 
-[C++ Dos and Don'ts](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++-dos-and-donts.md)
-
-**Mozilla:**
-[Coding style](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style)
-
-**WebKit:**
-[Code Style Guidelines](https://webkit.org/code-style-guidelines/)
+Ниже следующие ссылки служат источником информации для формирования собственных рекомендаций:
+- [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
+- [Chromium C++ style guide](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++.md), 
+- [Chromium C++ Dos and Don'ts](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++-dos-and-donts.md)
+- [Mozilla Coding style](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style)
+- [WebKit Code Style Guidelines](https://webkit.org/code-style-guidelines/)
 
 ## Набросок гайдлайна
 
