@@ -1,13 +1,13 @@
-Стиль форматирования кода применяется используемый в проекте [LLVM](https://llvm.org/docs/CodingStandards.html).
+By default it is recommended to use guideline of [LLVM] (https://llvm.org/docs/CodingStandards.html) project.
 
-Ниже следующие ссылки служат источником информации для формирования собственных рекомендаций:
+There are some other guides below that can also inspire us:
 - [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
 - [Chromium C++ style guide](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++.md), 
 - [Chromium C++ Dos and Don'ts](https://chromium.googlesource.com/chromium/src/+/master/styleguide/c++/c++-dos-and-donts.md)
 - [Mozilla Coding style](https://developer.mozilla.org/en-US/docs/Mozilla/Developer_guide/Coding_Style)
 - [WebKit Code Style Guidelines](https://webkit.org/code-style-guidelines/)
 
-## Набросок гайдлайна
+## Style guideline draft
 
 1. Comment out the reason to deviate code style rules
 
