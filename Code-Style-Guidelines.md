@@ -1,4 +1,4 @@
-By default it is recommended to use guideline of [LLVM] (https://llvm.org/docs/CodingStandards.html) project.
+By default it is recommended to use guideline of [LLVM](https://llvm.org/docs/CodingStandards.html) project.
 
 There are some other guides below that can also inspire us:
 - [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)
