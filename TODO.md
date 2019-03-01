@@ -1,7 +1,3 @@
-Let's start 
-
-## TODO:
-
 1. Setup qemu for bare metal development: https://wiki.osdev.org/Raspberry_Pi_Bare_Bones
 1. Study and implement habrahabr example: https://habr.com/ru/post/208726/
 1. Implement naive memory allocator  (or study how definately default compiler allocator works)
