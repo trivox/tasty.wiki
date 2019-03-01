@@ -1,15 +1,24 @@
-Что же, начнем. Первоначальный список TODO:
+Let's start 
 
-1. Настроить qemu под bare metal: https://wiki.osdev.org/Raspberry_Pi_Bare_Bones
-1. Разобрать пример с хабра: https://habr.com/ru/post/208726/
-1. Написать примитивный аллокатор памяти (или четко понять как работает стандартный аллокатор компилятора)
-1. Научиться обрабатывать системные часы
-1. Создать две примитивных процедуры, управляющих диодом (диодами)
-1. Описать структуры данных процесса
-1. Написать тривиальный планировщик как сменщик процессов
-1. Отработать смену процессов на двух процессах
-1. Реализовать порождение и конец процесса
-1. Реализовать вывод в UART для отладки на железе.
+## TODO:
 
-Книга:
+1. Setup qemu for bare metal development: https://wiki.osdev.org/Raspberry_Pi_Bare_Bones
+1. Study and implement habrahabr example: https://habr.com/ru/post/208726/
+1. Implement naive memory allocator  (or study how definately default compiler allocator works)
+1. Study system clock handling
+1. Study how to write into UART
+1. Implement two naive procedures that generate output (LED/UART)
+1. Implement process classes
+1. Implement scheduler to switch processes, debug it with two predefined processes that use procedures described before
+1. Implement starting and ending of processes;
+1. Implement fully scheduler and multiprogramming flow
+1. Implement memory manager
+1. Implement echo terminal via UART and use it for a command-driven debug
+1. Implement I/O mechanisms
+1. Implement File System
+1. Implement system calls
+1. Port userspace utils
+1. Build tasty in tasty environment
+
+Book:
 https://mcdtu.files.wordpress.com/2017/03/tanenbaum_woodhull_operating-systems-design-implementation-3rd-edition.pdf
