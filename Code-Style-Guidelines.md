@@ -15,7 +15,7 @@ There are some other guides below that can also inspire us:
 
 1. Comment every meaningful statement of headers
 
-1. Good things to comment what happens when something unexpected happens inside a method/function: does the method return null? Abort? Format your hard disk?
+1. Good things to comment what happens when something unexpected happens inside a method/function: does it return null? Abort? Format your hard disk?
 
 1. Use C++ style one line comments (//)
 
