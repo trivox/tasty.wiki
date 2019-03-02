@@ -4,3 +4,6 @@ A Cambridge University course that focuses on programming an Raspberry Pi in ass
 An example of a blinking LED (Hello World) on the Raspberry Pi in assembly language. (Russian)
 [Мигаем диодиком на Raspberry Pi с помощью ассемблера](https://habr.com/ru/sandbox/90511/)
 
+[BCM2835 ARM Peripherals](https://www.raspberrypi.org/documentation/hardware/raspberrypi/bcm2835/BCM2835-ARM-Peripherals.pdf)
+
+[ARM1176JZF-S™ Technical Reference Manual](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.ddi0301h/index.html)
